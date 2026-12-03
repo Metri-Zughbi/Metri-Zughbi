@@ -6,16 +6,24 @@ window.MICROGRAPHS = [
     "edited": "images/micrographs/lom/mn-smokey-quartz-lom-edited.jpg",
     "original": "images/micrographs/lom/mn-smokey-quartz-lom-original.jpg",
     "title": "Mn Smokey Quartz LOM",
-    "caption": "Natural Mn-bearing microcrystalline, smokey quartz imaged with depth-of-field stacking under mixed lighting conditions; contrast and sharpness enhancements.",
+    "caption": "Natural Mn-bearing microcrystalline, smokey quartz imaged with depth-of-field stacking under mixed lighting conditions; contrast and sharpness enhancements",
     "alt": "Mn Smokey Quartz LOM"
   },
   {
     "technique": "lom",
-    "edited": "images/micrographs/lom/lom-02-edited.jpg",
-    "original": "images/micrographs/lom/lom-02-original.jpg",
-    "title": "Title of micrograph 02",
-    "caption": "Replace with your material, technique, or image description.",
+    "edited": "images/micrographs/lom/diamond-covered-casing-brass.jpg",
+    "original": ,
+    "title": "Diamond Covered Casing Brass",
+    "caption": "Casing brass with embedded diamonds resulting from polishing media, swab etched with ferric chloride for 5 seconds; imaged with full coaxial lighting",
     "alt": "LOM edited image placeholder 02"
+  },
+  {
+    "technique": "lom",
+    "edited": "images/micrographs/lom/mystery-meteorite-slag.jpg",
+    "original": ,
+    "title": "Mystery Meteorite Slag",
+    "caption": "Outer slag of a meteorite with unknown origin imaged with depth-of-field stacking under mixed lighting conditions",
+    "alt": "Mystery Meteorite Slag"
   },
   {
     "technique": "sem",
