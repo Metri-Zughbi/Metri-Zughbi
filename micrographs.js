@@ -26,6 +26,22 @@ window.MICROGRAPHS = [
     "alt": "Mystery Meteorite Slag"
   },
   {
+    "technique": "lom",
+    "edited": "images/micrographs/lom/cu-ni-layered-ring.jpg",
+    "original": ,
+    "title": "Cu-Ni Layered Ring",
+    "caption": "Cross-section of layered ring made of forge welded Cu and Ni, dip etched face down in waterless Kalling's Reagent for 3 seconds; imaged with depth-of-field stacking under mixed lighting conditions with glare correction",
+    "alt": "Cu-Ni Layered Ring"
+  },
+  {
+    "technique": "lom",
+    "edited": "images/micrographs/lom/mystery-meteorite-slag.jpg",
+    "original": ,
+    "title": "Muonionalusta Meteorite",
+    "caption": "Offcut of the Muonionalusta Meteorite with fine octahedrite iron meteorite (type IVA) that impacted northern Sweden about a million years ago; swab etched with nitric acid then ferric chloride for 3 seconds, immaged at 100x",
+    "alt": "Muonionalusta Meteorite"
+  },
+  {
     "technique": "sem",
     "edited": "images/micrographs/sem/sem-01-edited.jpg",
     "original": "images/micrographs/sem/sem-01-original.jpg",
