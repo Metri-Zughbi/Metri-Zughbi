@@ -3,8 +3,8 @@
 window.MICROGRAPHS = [
   {
     "technique": "lom",
-    "edited": "images/micrographs/lom/Mn-Smokey Quartz-LOM-edited.jpg",
-    "original": "images/micrographs/lom/Mn-Smokey Quartz-LOM-original.jpg",
+    "edited": "images/micrographs/lom/mn-smokey-quartz-lom-edited.jpg",
+    "original": "images/micrographs/lom/mn-smokey-quartz-lom-original.jpg",
     "title": "Mn Smokey Quartz LOM",
     "caption": "Natural Mn-bearing microcrystalline, smokey quartz imaged with depth-of-field stacking under mixed lighting conditions; contrast and sharpness enhancements.",
     "alt": "Mn Smokey Quartz LOM"
