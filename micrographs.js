@@ -93,12 +93,4 @@ window.MICROGRAPHS = [
     "caption": "Nanoagglomerate of Al particle peppered with mixed metal oxides under bright field imaging in transmission mode",
     "alt": "Nanothermite Bunny"
   },
-  {
-    "technique": "tem",
-    "edited": "images/micrographs/tem/tem-02-edited.jpg",
-    "original": "images/micrographs/tem/tem-02-original.jpg",
-    "title": "Title of micrograph 02",
-    "caption": "Replace with your material, technique, or image description.",
-    "alt": "TEM edited image placeholder 02"
-  }
 ];
