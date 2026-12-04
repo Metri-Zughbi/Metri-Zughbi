@@ -1,15 +1,1827 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Metri Zughbi — materials scientist, researcher, and microscopy enthusiast at Lehigh University." name="description"/>
-<title>Curriculum vitae | Metri Zughbi</title>
-<link href="style.css" rel="stylesheet"/>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Metri Zughbi — Curriculum Vitae, research, publications, leadership, and academic experience."/>
+  <title>Curriculum Vitae | Metri Zughbi</title>
+
+  <link href="style.css" rel="stylesheet"/>
+
+  <style>
+
+    /* =========================================
+       FULL CV PAGE STYLING
+       These styles only affect the CV webpage.
+       ========================================= */
+
+    .full-cv {
+      max-width: 1350px;
+      margin: 0 auto;
+      padding: 60px 6% 80px;
+    }
+
+    .cv-hero {
+      padding-bottom: 40px;
+    }
+
+    .cv-hero h1 {
+      font-size: clamp(48px, 7vw, 94px);
+      margin: 15px 0 30px;
+      line-height: 1.05;
+    }
+
+    .cv-hero h2 {
+      font: 400 clamp(28px, 4vw, 42px)/1.2 var(--serif);
+      margin-bottom: 12px;
+    }
+
+    .cv-contact {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 24px;
+      overflow-wrap: anywhere;
+    }
+
+    .cv-contact a:hover {
+      color: var(--gold);
+    }
+
+    .cv-downloads {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    /* CV navigation menu */
+
+    .cv-index {
+      padding: 30px 0 40px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .cv-index-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .cv-index-grid a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: #1c2420;
+      font-size: 16px;
+      transition: border-color .2s, background .2s;
+    }
+
+    .cv-index-grid a:hover {
+      border-color: var(--gold);
+      background: #252d27;
+    }
+
+    .cv-index-grid span {
+      color: var(--gold);
+    }
+
+    /* Individual CV sections */
+
+    .cv-block {
+      padding: 48px 0;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 25px;
+    }
+
+    .cv-block h2 {
+      font: 400 clamp(32px, 4vw, 52px)/1.15 var(--serif);
+      letter-spacing: -.035em;
+      margin: 0 0 28px;
+    }
+
+    .cv-block h3 {
+      font: 400 27px/1.3 var(--serif);
+      margin: 30px 0 18px;
+    }
+
+    /* Date and description rows */
+
+    .cv-entry {
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 28px;
+      padding: 23px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+
+    .cv-entry:last-child {
+      border-bottom: none;
+    }
+
+    .cv-date {
+      color: var(--gold);
+      font-size: 13px;
+      letter-spacing: .065em;
+      line-height: 1.7;
+      padding-top: 4px;
+    }
+
+    .cv-entry h4 {
+      color: var(--ink);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.4;
+      margin: 0 0 6px;
+    }
+
+    .cv-organization {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 0 12px;
+    }
+
+    .cv-entry ul {
+      margin: 12px 0 0;
+      padding-left: 20px;
+    }
+
+    .cv-entry li,
+    .cv-entry p:not(.cv-organization) {
+      font-size: 17px;
+      line-height: 1.8;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .cv-entry li::marker {
+      color: var(--gold);
+    }
+
+    .cv-return {
+      display: inline-block;
+      margin-top: 22px;
+      font-size: 14px;
+      color: var(--gold);
+      border-bottom: 1px solid #e7b77a55;
+    }
+
+    .cv-return:hover {
+      color: var(--ink);
+    }
+
+    /* Publications */
+
+    .full-cv .publication-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .full-cv .pub-card a {
+      display: block;
+    }
+
+    .full-cv .pub-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 8/5;
+      object-fit: contain;
+      background: #27312c;
+    }
+
+    .full-cv .pub-info {
+      padding: 22px;
+    }
+
+    .full-cv .pub-info h4 {
+      font-size: 19px;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .full-cv .pub-info p {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 8px;
+    }
+
+    .publication-doi {
+      display: block;
+      margin-top: 15px;
+      color: var(--gold);
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    /* Technical skills */
+
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      border: 1px solid var(--line);
+      background: #1c2420;
+      border-radius: 4px;
+      padding: 24px;
+    }
+
+    .skill-card h3 {
+      color: var(--gold);
+      font: 400 25px/1.2 var(--serif);
+      margin: 0 0 18px;
+    }
+
+    .skill-card ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .skill-card li {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 5px;
+    }
+
+    .skill-card li::marker {
+      color: var(--gold);
+    }
+
+    /* Coursework */
+
+    .course-group {
+      padding: 25px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .course-group:last-child {
+      border-bottom: none;
+    }
+
+    .course-group h3 {
+      margin: 0 0 20px;
+      color: var(--gold);
+    }
+
+    .course-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 35px;
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .course-list li {
+      font-size: 17px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .course-list li::marker {
+      color: var(--gold);
+    }
+
+    /* Mobile responsiveness */
+
+    @media (max-width: 900px) {
+
+      .cv-index-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .cv-entry {
+        grid-template-columns: 160px minmax(0, 1fr);
+        gap: 20px;
+      }
+
+    }
+
+    @media (max-width: 650px) {
+
+      .full-cv {
+        padding: 35px 6% 55px;
+      }
+
+      .cv-index-grid,
+      .skill-grid,
+      .course-list,
+      .full-cv .publication-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cv-entry {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+
+      .cv-entry h4 {
+        font-size: 19px;
+      }
+
+      .cv-entry li {
+        font-size: 16px;
+      }
+
+      .cv-block {
+        padding: 32px 0;
+      }
+
+    }
+
+    /* Print-friendly CV */
+
+    @media print {
+
+      body {
+        background: white !important;
+        color: black !important;
+      }
+
+      .full-cv {
+        max-width: none;
+        padding: 0;
+        --ink: #111;
+        --muted: #333;
+        --gold: #444;
+        --line: #ccc;
+      }
+
+      .top,
+      footer,
+      .back-link,
+      .cv-index,
+      .cv-downloads,
+      .cv-return,
+      .skip,
+      dialog {
+        display: none !important;
+      }
+
+      .cv-entry,
+      .skill-card,
+      .pub-card {
+        break-inside: avoid;
+      }
+
+      .skill-card,
+      .pub-card {
+        background: white !important;
+      }
+
+    }
+
+  </style>
 </head>
+
 <body>
+
 <a class="skip" href="#main-content">Skip to content</a>
-<header class="top" id="top"><a aria-label="Metri Zughbi home" class="brand" href="index.html"><span class="mark">M<span>Z</span></span><span>METRI ZUGHBI</span></a><nav aria-label="Main navigation"><a href="research.html">Research</a><a href="micrograph-gallery.html">Gallery</a><a aria-current="page" href="cv.html">CV</a></nav><a class="contact" href="connect.html">Connect <span aria-hidden="true">↗</span></a></header>
-<main id="main-content"><section class="section cv cv-page-section" id="cv"><a class="back-link" href="index.html">← Home</a><div class="section-head"><div><p class="eyebrow">03 / THE BACKGROUND</p><h2>Curriculum vitae</h2></div><p>A brief overview of my academic background, research, publications, and service. <a class="inline-link" data-cv="" href="CV.pdf">View / download full CV ↗</a></p></div><div class="cv-grid"><div><h3>Education &amp; research</h3><div class="timeline"><article><span>2025 — Present</span><h4>Ph.D. in Materials Science &amp; Engineering</h4><p>Lehigh University · Graduate Student Researcher</p></article><article><span>2024 — 2025</span><h4>NREIP Researcher</h4><p>U.S. Naval Research Laboratory</p></article><article><span>2021 — 2025</span><h4>B.S. in Materials Science &amp; Engineering</h4><p>Lehigh University</p></article></div><h3>Leadership &amp; outreach</h3><div class="leadership-list"><div class="award"><span>2026 — Present</span><div><strong>President’s Council of Student Advisors (PCSA) Delegate</strong><p>The American Ceramic Society (ACerS)</p></div></div><div class="award"><span>2025 — Present</span><div><strong>Director, Materials Summer Camp</strong><p>Lehigh Valley Chapter of ASM International</p></div></div><div class="award"><span>2024 — Present</span><div><strong>Student Representative</strong><p>Lehigh Valley Chapter of ASM International</p></div></div></div></div><div><h3>Selected recognition</h3><div class="award"><span>2026</span><div><strong>NSF Graduate Research Fellowship</strong><p>National Science Foundation</p></div></div><div class="award"><span>2026</span><div><strong>First place — SEM ceramography</strong><p>MS&amp;T Ceramograph Competition</p></div></div><div class="award"><span>2025</span><div><strong>Second place — optical microscopy</strong><p>MS&amp;T Ceramograph Competition</p></div></div><div class="award"><span>2025</span><div><strong>Harmer Prize</strong><p>Lehigh University</p></div></div><h3 class="pub-title">Selected publications</h3><div class="publication-grid"><article class="pub-card"><a href="https://doi.org/10.1007/s10853-024-10569-9" rel="noopener noreferrer" target="_blank"><img alt="Graphical abstract for the 2025 paper (image placeholder)" src="images/publication-2025.jpg"/><div class="pub-info"><span class="eyebrow">JOURNAL OF MATERIALS SCIENCE · 2025</span><h4>Correlation between grain-boundary segregation behaviors of calcium and yttrium and enhanced fracture toughness in magnesium aluminate spinel <span aria-hidden="true">↗</span></h4></div></a></article><article class="pub-card"><a href="https://doi.org/10.1007/s10853-024-10171-z" rel="noopener noreferrer" target="_blank"><img alt="Graphical abstract for the 2024 paper (image placeholder)" src="images/publication-2024.jpg"/><div class="pub-info"><span class="eyebrow">JOURNAL OF MATERIALS SCIENCE · 2024</span><h4>Quantitative analysis of grain boundary segregation and fracture behavior in Ca-doped magnesium aluminate spinel <span aria-hidden="true">↗</span></h4></div></a></article></div></div></div></section></main><footer><div><a class="brand" href="index.html"><span class="mark">M<span>Z</span></span><span>METRI ZUGHBI</span></a><p>Always looking closer.</p></div><a href="https://www.linkedin.com/in/metri-zughbi/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
-<dialog aria-labelledby="cv-dialog-title" class="cv-dialog" id="cv-dialog"><div class="dialog-head"><div><p class="eyebrow">CURRICULUM VITAE</p><h2 id="cv-dialog-title">Metri Zughbi</h2></div><div class="dialog-actions"><a class="outline-button" download="" href="CV.pdf">Download PDF ↓</a><a class="outline-button" href="CV.pdf" rel="noopener" target="_blank">Open PDF ↗</a><button aria-label="Close CV viewer" class="close-dialog" data-close="" type="button">×</button></div></div><iframe data-pdf="CV.pdf" title="Metri Zughbi curriculum vitae"></iframe><p class="dialog-note">If your browser does not display the PDF, use Open PDF or Download PDF.</p></dialog><script defer="" src="micrographs.js"></script><script defer="" src="site.js"></script></body></html>
+
+<!-- =========================================
+     MAIN WEBSITE NAVIGATION
+     ========================================= -->
+
+<header class="top" id="top">
+
+  <a aria-label="Metri Zughbi home" class="brand" href="index.html">
+    <span class="mark">M<span>Z</span></span>
+    <span>METRI ZUGHBI</span>
+  </a>
+
+  <nav aria-label="Main navigation">
+    <a href="research.html">Research</a>
+    <a href="micrograph-gallery.html">Gallery</a>
+    <a aria-current="page" href="cv.html">CV</a>
+  </nav>
+
+  <a class="contact" href="connect.html">
+    Connect <span aria-hidden="true">↗</span>
+  </a>
+
+</header>
+
+<main id="main-content" class="full-cv">
+
+  <!-- =======================================
+       CV INTRODUCTION
+       ======================================= -->
+
+  <section class="cv-hero">
+
+    <a class="back-link" href="index.html">← Home</a>
+
+    <p class="eyebrow">03 / THE BACKGROUND</p>
+
+    <h1>Curriculum <em>vitae.</em></h1>
+
+    <h2>Metri Zughbi</h2>
+
+    <p class="cv-contact">
+      Bethlehem, Pennsylvania 18015<br>
+      Ph.D. Student in Materials Science and Engineering<br>
+      Lehigh University · NSF GRFP Fellow<br>
+      <a href="mailto:metri.zughbi@gmail.com">
+        metri.zughbi@gmail.com
+      </a>
+      ·
+      <a href="https://www.linkedin.com/in/metri-zughbi/"
+         target="_blank" rel="noopener noreferrer">
+        LinkedIn ↗
+      </a>
+    </p>
+
+    <div class="cv-downloads">
+
+      <a class="outline-button" data-cv href="CV.pdf">
+        View full CV PDF ↗
+      </a>
+
+      <a class="outline-button" href="CV.pdf" download>
+        Download CV ↓
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- =======================================
+       CV SECTION INDEX
+       ======================================= -->
+
+  <nav class="cv-index" id="cv-index" aria-label="CV sections">
+
+    <p class="eyebrow">EXPLORE THE CV</p>
+
+    <div class="cv-index-grid">
+
+      <a href="#education">Education <span>↓</span></a>
+      <a href="#research">Research experience <span>↓</span></a>
+      <a href="#publications">Publications <span>↓</span></a>
+      <a href="#presentations">Presentations &amp; talks <span>↓</span></a>
+      <a href="#collaborations">Collaborated presentations <span>↓</span></a>
+      <a href="#recognition">Awards &amp; recognition <span>↓</span></a>
+      <a href="#skills">Technical skills <span>↓</span></a>
+      <a href="#leadership">Leadership &amp; outreach <span>↓</span></a>
+      <a href="#campus">Campus involvement <span>↓</span></a>
+      <a href="#experience">Additional experience <span>↓</span></a>
+      <a href="#coursework">Coursework <span>↓</span></a>
+
+    </div>
+
+  </nav>
+
+  <!-- =======================================
+       01 / EDUCATION
+       ======================================= -->
+
+  <section class="cv-block" id="education">
+
+    <p class="eyebrow">01 / ACADEMIC BACKGROUND</p>
+    <h2>Education</h2>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">AUGUST 2025 — PRESENT</div>
+
+      <div>
+        <h4>Ph.D. Student in Materials Science and Engineering</h4>
+        <p class="cv-organization">Lehigh University · Bethlehem, PA</p>
+        <ul>
+          <li>Cumulative GPA: 3.93/4.00</li>
+          <li>National Science Foundation Graduate Research Fellowship Program (NSF GRFP) Fellow, 2026</li>
+        </ul>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">AUGUST 2021 — MAY 2025</div>
+
+      <div>
+        <h4>Bachelor of Science in Materials Science and Engineering</h4>
+        <p class="cv-organization">Lehigh University · Bethlehem, PA</p>
+        <ul>
+          <li>Cumulative GPA: 3.85/4.00</li>
+          <li>Dean's List — all semesters</li>
+        </ul>
+      </div>
+
+    </article>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       02 / RESEARCH EXPERIENCE
+       ======================================= -->
+
+  <section class="cv-block" id="research">
+
+    <p class="eyebrow">02 / SCIENTIFIC EXPERIENCE</p>
+    <h2>Research experience</h2>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">AUGUST 2025 — PRESENT</div>
+
+      <div>
+
+        <h4>Graduate Student Researcher</h4>
+
+        <p class="cv-organization">
+          Lehigh University · Materials Science and Engineering Department · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Primary project: Investigate alkali oxide-induced, grain boundary-mediated toughening mechanisms in nanocrystalline ceramics under Professor Ricardo Castro.</li>
+          <li>Specialize in sintering and powder processing of a variety of ceramics and metals.</li>
+          <li>Develop a novel process for nanothermite powder synthesis via an adapted sonochemical synthesis approach, IP pending.</li>
+          <li>Oversee comprehensive laboratory operations, managing supply inventory, performing equipment maintenance, and designing custom safety infrastructure to optimize the research environment.</li>
+          <li>Expanded laboratory processing capabilities by successfully executing the high-temperature casting of a CrMnFeCoNi high-entropy alloy (HEA).</li>
+          <li>Oversee and run an undergraduate research project investigating the influence of Bi₂O₃ on the liquid-phase sintering behavior of yttria-stabilized zirconia.</li>
+          <li>Revamped and maintain the research group's website to improve networking and outreach capabilities.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">JUNE 2024 — AUGUST 2025</div>
+
+      <div>
+
+        <h4>Naval Research Enterprise Internship Program (NREIP) Researcher</h4>
+
+        <p class="cv-organization">
+          U.S. Naval Research Laboratory (NRL) · Washington, D.C.
+        </p>
+
+        <ul>
+          <li>Optimized synthesis of nanostructured semiconductor nanopowders to improve thermoelectric performance in sintered nanostructured materials.</li>
+          <li>Investigated fundamental toughening mechanisms via defect engineering in ceramics and brittle materials.</li>
+          <li>Supported the development of high-entropy carbides for hypersonic applications.</li>
+          <li>Drafted a manuscript for publication on environmentally controlled processing and optimization of nanopowder fabrication for nanostructured and nanocomposite thermoelectric materials.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">NOVEMBER 2024 — MAY 2025</div>
+
+      <div>
+
+        <h4>Refractory High Entropy Alloy Researcher</h4>
+
+        <p class="cv-organization">
+          Lehigh University · Mechanical Engineering Department · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Developed and fabricated refractory high-entropy alloy systems through metal-oxide reduction for additive manufacturing under Professors Helen Chan and Animesh Kundu, funded by the Manufacturing PA Innovation Program Fellowship.</li>
+          <li>Explored the role of alloying elements in the stabilization of microstructure during the reduction process.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">AUGUST 2024 — JANUARY 2025</div>
+
+      <div>
+
+        <h4>Loewy Institute Researcher</h4>
+
+        <p class="cv-organization">
+          Lehigh University · Materials Science and Engineering Department · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Studied the origins of dynamic recrystallization phenomena in rolled aluminum systems for solid-state recycling under Professor Wojtek Misiolek.</li>
+          <li>Focused on literature review and reexamination of EBSD datasets from heavily deformed grain interfaces.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">JUNE 2022 — FEBRUARY 2024</div>
+
+      <div>
+
+        <h4>NSF Ceramics Research</h4>
+
+        <p class="cv-organization">
+          Lehigh University · Materials Science and Engineering Department · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Researched novel dopants for scalable synthesis of extreme-environment ceramics.</li>
+          <li>Constructed a Python script for quantitative fracture analysis of crack propagation in EBSD datasets under Professors Masashi Watanabe and Animesh Kundu.</li>
+          <li>Engaged in synthesis, heat treatment, sample preparation, microhardness testing, and SEM imaging.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">SEPTEMBER 2023 — FEBRUARY 2024</div>
+
+      <div>
+
+        <h4>Undergraduate Researcher</h4>
+
+        <p class="cv-organization">
+          Lehigh University · Materials Science and Engineering Department · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Studied strengthening mechanisms and stability of Ni-W nanocrystalline alloys under Professor Helen Chan.</li>
+          <li>Conducted quantitative analysis of TEM micrographs, including grain size and phase volume fraction measurements.</li>
+          <li>Focused on metallographic sample preparation of highly sensitive samples.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <a class="page-link" href="research.html">
+      Explore my research projects ↗
+    </a>
+
+    <br>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       03 / PUBLICATIONS
+       ======================================= -->
+
+  <section class="cv-block" id="publications">
+
+    <p class="eyebrow">03 / PUBLISHED RESEARCH</p>
+    <h2>Publications</h2>
+
+    <div class="publication-grid">
+
+      <article class="pub-card">
+
+        <a href="https://doi.org/10.1007/s10853-024-10569-9"
+           target="_blank" rel="noopener noreferrer">
+
+          <img src="images/publication-2025.jpg"
+               alt="Graphical abstract of the 2025 magnesium aluminate spinel publication"
+               loading="lazy"/>
+
+          <div class="pub-info">
+
+            <span class="eyebrow">
+              JOURNAL OF MATERIALS SCIENCE · 2025
+            </span>
+
+            <h4>
+              Correlation between grain-boundary segregation behaviors of calcium and yttrium and enhanced fracture toughness in magnesium aluminate spinel ↗
+            </h4>
+
+            <p>
+              Campos-Quiros, A., <strong>Zughbi, M.</strong>,
+              Kundu, A., &amp; Watanabe, M.
+            </p>
+
+            <p>
+              <em>Journal of Materials Science</em>,
+              60(4), 1826–1852 (2025).
+            </p>
+
+            <span class="publication-doi">
+              DOI: 10.1007/s10853-024-10569-9
+            </span>
+
+          </div>
+
+        </a>
+
+      </article>
+
+      <article class="pub-card">
+
+        <a href="https://doi.org/10.1007/s10853-024-10171-z"
+           target="_blank" rel="noopener noreferrer">
+
+          <img src="images/publication-2024.jpg"
+               alt="Graphical abstract of the 2024 calcium-doped spinel publication"
+               loading="lazy"/>
+
+          <div class="pub-info">
+
+            <span class="eyebrow">
+              JOURNAL OF MATERIALS SCIENCE · 2024
+            </span>
+
+            <h4>
+              Quantitative analysis of grain boundary segregation and fracture behavior in Ca-doped magnesium aluminate spinel ↗
+            </h4>
+
+            <p>
+              Campos-Quiros, A., <strong>Zughbi, M.</strong>,
+              Kundu, A., &amp; Watanabe, M.
+            </p>
+
+            <p>
+              <em>Journal of Materials Science</em>,
+              59(36), 16862–16883 (2024).
+            </p>
+
+            <span class="publication-doi">
+              DOI: 10.1007/s10853-024-10171-z
+            </span>
+
+          </div>
+
+        </a>
+
+      </article>
+
+    </div>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       04 / PRESENTATIONS AND TALKS
+       ======================================= -->
+
+  <section class="cv-block" id="presentations">
+
+    <p class="eyebrow">04 / SCIENTIFIC COMMUNICATION</p>
+    <h2>Presentations &amp; talks</h2>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">OCTOBER 2026</div>
+
+      <div>
+        <h4>Tailoring Al° Nanoparticles for Enhanced Energetic Applications via Polyelectrolyte Precursor Synthesis</h4>
+        <p class="cv-organization">Conference Talk · Materials Science and Technology Conference 2026 (MS&amp;T 26)</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">OCTOBER 2026</div>
+
+      <div>
+        <h4>Effects of High Pressure Torsion on the Microstructure of MnCrFeNiCo</h4>
+        <p class="cv-organization">Poster · Materials Science and Technology Conference 2026 (MS&amp;T 26)</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">APRIL 2026</div>
+
+      <div>
+        <h4>High Temperature Nanocrystalline Thermoelectric Material Synthesis</h4>
+        <p class="cv-organization">Poster · Mid-Atlantic Conference for Materials Engineering Technology (COMET) · ASM International</p>
+        <p>Awarded the People's Choice Award.</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">JANUARY 2026</div>
+
+      <div>
+        <h4>Optimized Nanopowder Manufacturing for Nanostructured Si-Ge Thermoelectric Materials</h4>
+        <p class="cv-organization">Invited Talk · International Conference and Expo on Advanced Ceramics and Composites (ICAAC 26)</p>
+        <p>Presented a 30-minute invited talk.</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">NOVEMBER 2025</div>
+
+      <div>
+        <h4>Nanopowders and Nightcaps: Life of a Lehigh Undergrad</h4>
+        <p class="cv-organization">Keynote Presentation · Lehigh Valley Chapter of ASM International</p>
+        <p>Presented a 20-minute keynote presentation geared toward inspiring undergraduates to become involved in research.</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MARCH 2025</div>
+
+      <div>
+        <h4>High Temperature Nanocrystalline Thermoelectric Material Synthesis</h4>
+        <p class="cv-organization">Poster · The Minerals, Metals, and Materials Conference 2025 (TMS 25)</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">OCTOBER 2023</div>
+
+      <div>
+        <h4>Quantitative Analysis of Crack Propagation in Doped MgAl₂O₄ Spinel</h4>
+        <p class="cv-organization">Poster · Materials Science and Technology Conference 2023 (MS&amp;T 23)</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">APRIL 2023</div>
+
+      <div>
+        <h4>Quantitative Analysis of Crack Propagation in Doped MgAl₂O₄ Spinel</h4>
+        <p class="cv-organization">Poster · David and Lorraine Freed Undergraduate Research Symposium · Lehigh University</p>
+        <p>Awarded the People's Choice Award.</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">OCTOBER 2022</div>
+
+      <div>
+        <h4>Quantitative Analysis of Crack Propagation in Doped MgAl₂O₄ Spinel</h4>
+        <p class="cv-organization">Presentation · Materials Science Undergraduate Research Symposium · Lehigh University</p>
+        <p>Awarded Best Presentation and Largest Scientific Impact.</p>
+      </div>
+
+    </article>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       05 / COLLABORATED PRESENTATIONS
+       ======================================= -->
+
+  <section class="cv-block" id="collaborations">
+
+    <p class="eyebrow">05 / COLLABORATIVE RESEARCH</p>
+    <h2>Collaborated presentations &amp; talks</h2>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MARCH 2027 · UPCOMING</div>
+
+      <div>
+        <h4>Deformation-Driven Pathways to Nanocrystalline Multi-Principal Element Alloys</h4>
+        <p class="cv-organization">The Minerals, Metals, and Materials Conference 2027 (TMS 27)</p>
+        <p>Listed in CV as a contributor to the talk by Helen Chan.</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">OCTOBER 2026</div>
+
+      <div>
+        <h4>Microstructural Pathways to Nanocrystalline Multi-Principal Element Alloys (MPEAs)</h4>
+        <p class="cv-organization">Materials Science and Technology Conference 2026 (MS&amp;T 26)</p>
+        <p>Cited on the talk by Daniela Fonseca.</p>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">OCTOBER 2025</div>
+
+      <div>
+        <h4>Synthesis of Refractory High Entropy Alloys by Solid State Reduction of Oxides</h4>
+        <p class="cv-organization">Materials Science and Technology Conference 2025 (MS&amp;T 25)</p>
+        <p>Cited on the talk by Helen Chan.</p>
+      </div>
+
+    </article>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       06 / AWARDS AND RECOGNITION
+       ======================================= -->
+
+  <section class="cv-block" id="recognition">
+
+    <p class="eyebrow">06 / ACHIEVEMENTS</p>
+    <h2>Awards &amp; recognition</h2>
+
+    <article class="cv-entry">
+      <div class="cv-date">OCTOBER 2026</div>
+      <div>
+        <h4>Ceramographic Award — First Place in SEM</h4>
+        <p class="cv-organization">MS&amp;T 26 Ceramograph Competition</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">APRIL 2026</div>
+      <div>
+        <h4>Graduate Research Fellowship Program (NSF GRFP)</h4>
+        <p class="cv-organization">National Science Foundation</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">APRIL 2026</div>
+      <div>
+        <h4>People's Choice Award</h4>
+        <p class="cv-organization">COMET Poster Contest · ASM International</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">NOVEMBER 2025</div>
+      <div>
+        <h4>Outstanding Young Member Award</h4>
+        <p class="cv-organization">Lehigh Valley Chapter of ASM International</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">OCTOBER 2025</div>
+      <div>
+        <h4>Ceramographic Award — Second Place in LOM</h4>
+        <p class="cv-organization">MS&amp;T 25 Ceramograph Competition</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">APRIL 2025</div>
+      <div>
+        <h4>Harmer Prize</h4>
+        <p class="cv-organization">Lehigh University · Materials Science and Engineering Department</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">APRIL 2025</div>
+      <div>
+        <h4>Noah A. Kahn Memorial Award</h4>
+        <p class="cv-organization">ASTM International</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">FEBRUARY 2025</div>
+      <div>
+        <h4>Lehigh University Graduate Fellowship</h4>
+        <p class="cv-organization">Lehigh University</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">OCTOBER 2023</div>
+      <div>
+        <h4>Largest Scientific Impact / Best Presentation Awards</h4>
+        <p class="cv-organization">MSE Undergraduate Research Symposium</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">APRIL 2023</div>
+      <div>
+        <h4>Good Samaritan Award</h4>
+        <p class="cv-organization">Lehigh University · Materials Science and Engineering Department</p>
+      </div>
+    </article>
+
+    <article class="cv-entry">
+      <div class="cv-date">APRIL 2023</div>
+      <div>
+        <h4>People's Choice Award</h4>
+        <p class="cv-organization">David and Lorraine Freed Undergraduate Research Symposium</p>
+      </div>
+    </article>
+
+    <!-- Travel funding -->
+
+    <h3>Travel funding awards</h3>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MS&amp;T 2026</div>
+
+      <div>
+        <ul>
+          <li>TMS Materials Processing &amp; Manufacturing Division (MPMD) Student Travel Grant — $400</li>
+          <li>ACerS PCSA Travel Funding — $460</li>
+        </ul>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">ICAAC 2026</div>
+
+      <div>
+        <ul>
+          <li>Student and Young Professionals Registration Support Travel Funding — $275</li>
+        </ul>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">TMS 2025</div>
+
+      <div>
+        <ul>
+          <li>TMS Student Travel Grant — $200</li>
+          <li>Lehigh University Undergraduate Student Opportunity Fund — $1,000</li>
+          <li>MSE Undergraduate Travel Grant — $1,000</li>
+        </ul>
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MS&amp;T 2024</div>
+
+      <div>
+        <ul>
+          <li>Materials Advantage Travel Grant — $300</li>
+          <li>MSE Undergraduate Travel Grant — $1,150</li>
+        </ul>
+      </div>
+
+    </article>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       07 / TECHNICAL AND SOFTWARE SKILLS
+       ======================================= -->
+
+  <section class="cv-block" id="skills">
+
+    <p class="eyebrow">07 / TECHNICAL EXPERTISE</p>
+    <h2>Technical &amp; software skills</h2>
+
+    <div class="skill-grid">
+
+      <article class="skill-card">
+
+        <h3>Software &amp; programming</h3>
+
+        <ul>
+          <li>Python</li>
+          <li>HTML</li>
+          <li>ImageJ</li>
+          <li>Origin</li>
+          <li>Thermo-Calc / DICTRA</li>
+          <li>SolidWorks</li>
+          <li>Gatan Microscopy Suite Software</li>
+          <li>Aspen Plus</li>
+        </ul>
+
+      </article>
+
+      <article class="skill-card">
+
+        <h3>Microscopy</h3>
+
+        <ul>
+          <li>Transmission Electron Microscopy (TEM)</li>
+          <li>Scanning Electron Microscopy (SEM)</li>
+          <li>X-ray Energy Dispersive Spectroscopy (XEDS)</li>
+          <li>Electron Backscatter Diffraction (EBSD)</li>
+          <li>Focused Ion Beam (FIB)</li>
+          <li>Light Optical Microscopy (LOM)</li>
+          <li>Fractography</li>
+        </ul>
+
+      </article>
+
+      <article class="skill-card">
+
+        <h3>Materials characterization</h3>
+
+        <ul>
+          <li>Thermogravimetric Differential Scanning Calorimetry (TG-DSC)</li>
+          <li>Laser Flash Analysis (LFA)</li>
+          <li>X-ray Diffraction (XRD)</li>
+          <li>Fourier Transform Infrared Spectroscopy (FTIR)</li>
+          <li>Helium Pycnometry</li>
+          <li>Brunauer-Emmett-Teller (BET) Analysis</li>
+        </ul>
+
+      </article>
+
+      <article class="skill-card">
+
+        <h3>Mechanical testing</h3>
+
+        <ul>
+          <li>Hardness and microhardness testing</li>
+          <li>Bend / flexural testing</li>
+          <li>Tensile testing</li>
+        </ul>
+
+      </article>
+
+      <article class="skill-card">
+
+        <h3>Powder processing &amp; sintering</h3>
+
+        <ul>
+          <li>Ball milling</li>
+          <li>Pressureless sintering</li>
+          <li>Environmentally controlled sintering</li>
+          <li>Spark plasma sintering (SPS)</li>
+          <li>Fast firing</li>
+          <li>Cold isostatic pressing (CIP)</li>
+        </ul>
+
+      </article>
+
+      <article class="skill-card">
+
+        <h3>Laboratory skills</h3>
+
+        <ul>
+          <li>Metallographic sample preparation</li>
+          <li>Ceramic sample preparation</li>
+          <li>Glovebox work</li>
+          <li>Furnace maintenance</li>
+        </ul>
+
+      </article>
+
+    </div>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       08 / LEADERSHIP AND OUTREACH
+       ======================================= -->
+
+  <section class="cv-block" id="leadership">
+
+    <p class="eyebrow">08 / PROFESSIONAL SERVICE</p>
+    <h2>Leadership &amp; outreach</h2>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">AUGUST 2026 — PRESENT</div>
+
+      <div>
+
+        <h4>Member</h4>
+
+        <p class="cv-organization">
+          The National Society of Leadership and Success (NSLS)
+        </p>
+
+        <ul>
+          <li>Focused on the development of leadership skills and accessing professional networks to connect future leaders.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">JULY 2026 — PRESENT</div>
+
+      <div>
+
+        <h4>President's Council of Student Advisors (PCSA) Delegate</h4>
+
+        <p class="cv-organization">
+          The American Ceramic Society (ACerS)
+        </p>
+
+        <ul>
+          <li>Collaborative member of the communications committee, facilitating clear communication within ACerS and PCSA, including serving as the education liaison.</li>
+          <li>Developed demonstration videos to increase accessibility of simple, fun, and effective materials science experiments for K–12 educators.</li>
+          <li>Coordinated and recruited undergraduate students, graduate students, and postdoctoral researchers to write for the ACerS Bulletin.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MAY 2025 — PRESENT</div>
+
+      <div>
+
+        <h4>Director of Materials Summer Camp</h4>
+
+        <p class="cv-organization">
+          Lehigh Valley Chapter of ASM International
+        </p>
+
+        <ul>
+          <li>Overhauled and oversee the day camp curriculum by writing comprehensive instructor manuals for all laboratory demonstrations.</li>
+          <li>Developed and launched a new instructional module on functional electrochromic smart glass.</li>
+          <li>Streamline camp logistics, including scheduling, volunteer recruitment, and inventory management, utilizing historical data and feedback to enhance program quality.</li>
+          <li>Spearhead youth recruitment campaigns at local high schools and recruit students and young professionals to participate in program operations.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">AUGUST 2024 — PRESENT</div>
+
+      <div>
+
+        <h4>Student Representative</h4>
+
+        <p class="cv-organization">
+          Lehigh Valley Chapter of ASM International
+        </p>
+
+        <ul>
+          <li>Co-founded and orchestrated the inaugural joint-chapter Mid-Atlantic Conference on Materials Engineering Technology (COMET).</li>
+          <li>Started and hosted LVASM Materials Trivia Night, a social mixer for students to meet industry professionals, attended by approximately 60 participants in September 2025 and 40 in September 2026.</li>
+          <li>Facilitate academia-industry partnerships by driving networking initiatives and leading local recruitment efforts.</li>
+          <li>Collaborate in monthly executive meetings to plan, organize, and execute ongoing chapter events and outreach programs.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">AUGUST 2025 — AUGUST 2026</div>
+
+      <div>
+
+        <h4>Graduate Student Senate Representative</h4>
+
+        <p class="cv-organization">
+          Materials Science and Engineering Department · Lehigh University
+        </p>
+
+        <ul>
+          <li>Attended biweekly meetings to voice concerns on behalf of the graduate student committee.</li>
+          <li>Communicated important news, updates, and events to the MSE graduate student body.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">APRIL 2024 — MAY 2025</div>
+
+      <div>
+
+        <h4>Treasurer</h4>
+
+        <p class="cv-organization">
+          Lehigh University Blacksmithing Club
+        </p>
+
+        <ul>
+          <li>Organized the budget, handled purchasing, and assisted in planning the Lehigh University Blacksmithing Lab.</li>
+          <li>Facilitated communications between the club and sponsors for fundraising efforts.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">APRIL 2024 — MAY 2025</div>
+
+      <div>
+
+        <h4>President</h4>
+
+        <p class="cv-organization">
+          Student Materials Society (SMS) · Lehigh University
+        </p>
+
+        <ul>
+          <li>Coordinated and facilitated community-building and recruitment events for the Materials Science and Engineering Department.</li>
+          <li>Served as a liaison between students and the department to improve the undergraduate experience.</li>
+          <li>Aided in bringing the Order of the Engineer to Lehigh University.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">FEBRUARY 2024 — DECEMBER 2024</div>
+
+      <div>
+
+        <h4>Project Lead</h4>
+
+        <p class="cv-organization">
+          BattleBots Armor Design Capstone Team · Lehigh University
+        </p>
+
+        <ul>
+          <li>Developed the project plan, organized the team budget, and served as the key point of communication between the sponsor and advisor.</li>
+          <li>Developed a composite armor design for a hobby-weight, flame-thrower-equipped BattleBot and a testing methodology to evaluate the effectiveness of composite BattleBots armor.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">DECEMBER 2022 — AUGUST 2024</div>
+
+      <div>
+
+        <h4>Cofounder / Treasurer</h4>
+
+        <p class="cv-organization">
+          Lehigh University Robotics Club
+        </p>
+
+        <ul>
+          <li>Refounded the Robotics Club at Lehigh University, fostered a learning environment for engineering skills, and organized projects.</li>
+          <li>Responsible for recruitment, drafting bylaws, establishing the club's financial plan, and organizing internal projects and competitions.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MARCH 2019 — JANUARY 2023</div>
+
+      <div>
+
+        <h4>Assistant Instructor</h4>
+
+        <p class="cv-organization">
+          Lehigh Valley Taekwondo · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Trained adults and children in martial arts, emphasizing discipline, responsibility, and respect.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       09 / CAMPUS INVOLVEMENT
+       ======================================= -->
+
+  <section class="cv-block" id="campus">
+
+    <p class="eyebrow">09 / UNIVERSITY COMMUNITY</p>
+    <h2>Campus involvement</h2>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">NOVEMBER 2023 — PRESENT</div>
+
+      <div>
+
+        <h4>Tau Beta Phi</h4>
+
+        <p class="cv-organization">
+          Alpha Chapter · Lehigh University
+        </p>
+
+        <ul>
+          <li>Engineering honors fraternity dedicated to upstanding moral, ethical, and academic character.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">FEBRUARY 2023 — PRESENT</div>
+
+      <div>
+
+        <h4>Safety Committee Member</h4>
+
+        <p class="cv-organization">
+          Materials Science and Engineering Department · Lehigh University
+        </p>
+
+        <ul>
+          <li>Student representative responsible for creating a culture of safety and providing an outlet for safety-related issues.</li>
+          <li>Organized laboratory safety information, streamlined training, and digitized equipment logs to increase accessibility.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">SEPTEMBER 2023 — MAY 2025</div>
+
+      <div>
+
+        <h4>Course Grader</h4>
+
+        <p class="cv-organization">
+          Materials Science and Engineering Department · Lehigh University
+        </p>
+
+        <ul>
+          <li>Evaluated work and provided feedback for a materials processing class.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MARCH 2023 — MAY 2025</div>
+
+      <div>
+
+        <h4>Rossin Junior Fellow</h4>
+
+        <p class="cv-organization">
+          P.C. Rossin College of Engineering · Lehigh University
+        </p>
+
+        <ul>
+          <li>Served as a representative of the Materials Science and Engineering Department for admissions and recruitment events.</li>
+          <li>Served as a peer counselor and mentor for prospective and first-year engineering students.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       10 / ADDITIONAL EXPERIENCE
+       ======================================= -->
+
+  <section class="cv-block" id="experience">
+
+    <p class="eyebrow">10 / PROFESSIONAL EXPERIENCE</p>
+    <h2>Additional experience</h2>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">MAY 2023 — JUNE 2025</div>
+
+      <div>
+
+        <h4>Event Facilitator</h4>
+
+        <p class="cv-organization">
+          Lehigh Microscopy School · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Spearheaded content preparation by organizing, assembling, and distributing all instructional materials and event content, ensuring a seamless learning experience for participants.</li>
+          <li>Directed front desk operations and served as a main point of contact during the program, helping manage participant registration, daily inquiries, and scheduling.</li>
+          <li>Facilitated daily operations and anticipated the needs of faculty and students, streamlining on-site logistics to ensure the event ran efficiently from start to finish.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">OCTOBER 2021 — MAY 2025</div>
+
+      <div>
+
+        <h4>Building Manager</h4>
+
+        <p class="cv-organization">
+          Lehigh University Chaplain's Office · Bethlehem, PA
+        </p>
+
+        <ul>
+          <li>Managed daily operations and oversaw the functionality of the Dialogue Center, conducting regular facility inspections to promptly identify and resolve maintenance issues.</li>
+          <li>Executed opening and closing procedures and monitored the premises to uphold a secure and inviting environment for students and staff.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">JUNE 2021 — DECEMBER 2021</div>
+
+      <div>
+
+        <h4>Sales Representative</h4>
+
+        <p class="cv-organization">
+          Vector Marketing · Remote
+        </p>
+
+        <ul>
+          <li>Generated leads and closed sales in person and virtually.</li>
+          <li>Maintained customer relations and trained in innovative thinking and sales tactics.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <article class="cv-entry">
+
+      <div class="cv-date">JUNE 2020 — AUGUST 2021</div>
+
+      <div>
+
+        <h4>Warehouse Manager</h4>
+
+        <p class="cv-organization">
+          Dukat LLC · Edison, NJ
+        </p>
+
+        <ul>
+          <li>Managed an e-commerce returns facility warehouse, trained new hires, and maintained efficiency during COVID-19.</li>
+        </ul>
+
+      </div>
+
+    </article>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       11 / COURSEWORK
+       ======================================= -->
+
+  <section class="cv-block" id="coursework">
+
+    <p class="eyebrow">11 / ACADEMIC TRAINING</p>
+    <h2>Coursework</h2>
+
+    <div class="course-group">
+
+      <h3>Graduate materials science coursework</h3>
+
+      <ul class="course-list">
+        <li>Advanced Kinetics</li>
+        <li>Thermodynamics</li>
+        <li>Scientific Communication</li>
+        <li>Structure-Property Relationships</li>
+        <li>Thin Films</li>
+        <li>Strategies for Material Characterization</li>
+        <li>Biomaterials</li>
+      </ul>
+
+    </div>
+
+    <div class="course-group">
+
+      <h3>Graduate engineering coursework</h3>
+
+      <ul class="course-list">
+        <li>Energy Generation (Energy Systems)</li>
+      </ul>
+
+    </div>
+
+    <div class="course-group">
+
+      <h3>Audited graduate coursework</h3>
+
+      <ul class="course-list">
+        <li>Advanced Optical Spectroscopy</li>
+        <li>Advanced Transmission Electron Microscopy</li>
+      </ul>
+
+    </div>
+
+    <div class="course-group">
+
+      <h3>Undergraduate materials science coursework</h3>
+
+      <ul class="course-list">
+        <li>Material for Nanotechnology</li>
+        <li>Ceramic Materials</li>
+        <li>Physical Properties of Materials</li>
+        <li>Properties of Metals</li>
+        <li>Thermodynamics at the Macro/Nanoscale</li>
+        <li>Polymeric Materials</li>
+        <li>Diffusion and Phase Transformation</li>
+        <li>Engineering Materials and Processes</li>
+        <li>Electronic Properties of Materials</li>
+        <li>Materials Laboratory</li>
+        <li>Optical Properties of Materials</li>
+        <li>Failure Analysis Reports</li>
+        <li>Inorganic Glasses</li>
+        <li>Electron Microscopy and Microanalysis</li>
+        <li>Structure at the Nanoscale</li>
+      </ul>
+
+    </div>
+
+    <div class="course-group">
+
+      <h3>Undergraduate engineering coursework</h3>
+
+      <ul class="course-list">
+        <li>Nuclear Fusion and Radiation Protection</li>
+        <li>Blacksmithing</li>
+        <li>Computational Methods in Material Science</li>
+        <li>Slip Casting</li>
+        <li>Applied Engineering Computer Methods</li>
+        <li>Unit Operations Survey</li>
+        <li>Introduction to Electrical Engineering / Electrical Laboratory</li>
+        <li>Fundamental Engineering Mechanics</li>
+      </ul>
+
+    </div>
+
+    <a class="cv-return" href="#cv-index">↑ CV sections</a>
+
+  </section>
+
+  <!-- =======================================
+       BOTTOM CV DOWNLOAD
+       ======================================= -->
+
+  <section class="cv-block" style="text-align:center; border-bottom:none;">
+
+    <p class="eyebrow">TAKE A COPY WITH YOU</p>
+
+    <h2>Download my curriculum vitae.</h2>
+
+    <p style="color:var(--muted);">
+      A complete PDF version of my academic and professional background.
+    </p>
+
+    <div class="cv-downloads" style="justify-content:center;">
+
+      <a class="outline-button" data-cv href="CV.pdf">
+        View CV PDF ↗
+      </a>
+
+      <a class="outline-button" href="CV.pdf" download>
+        Download CV ↓
+      </a>
+
+      <a class="outline-button" href="connect.html">
+        Get in touch ↗
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- =========================================
+     WEBSITE FOOTER
+     ========================================= -->
+
+<footer>
+
+  <div>
+
+    <a class="brand" href="index.html">
+      <span class="mark">M<span>Z</span></span>
+      <span>METRI ZUGHBI</span>
+    </a>
+
+    <p>Always looking closer.</p>
+
+  </div>
+
+  <a href="https://www.linkedin.com/in/metri-zughbi/"
+     target="_blank" rel="noopener noreferrer">
+    LinkedIn ↗
+  </a>
+
+  <a href="#top">Back to top ↑</a>
+
+</footer>
+
+<!-- =========================================
+     PDF VIEWER
+     Uses the existing website JavaScript.
+     ========================================= -->
+
+<dialog class="cv-dialog"
+        id="cv-dialog"
+        aria-labelledby="cv-dialog-title">
+
+  <div class="dialog-head">
+
+    <div>
+      <p class="eyebrow">CURRICULUM VITAE</p>
+      <h2 id="cv-dialog-title">Metri Zughbi</h2>
+    </div>
+
+    <div class="dialog-actions">
+
+      <a class="outline-button" href="CV.pdf" download>
+        Download PDF ↓
+      </a>
+
+      <a class="outline-button" href="CV.pdf"
+         target="_blank" rel="noopener">
+        Open PDF ↗
+      </a>
+
+      <button class="close-dialog"
+              aria-label="Close CV viewer"
+              data-close
+              type="button">
+        ×
+      </button>
+
+    </div>
+
+  </div>
+
+  <iframe data-pdf="CV.pdf"
+          title="Metri Zughbi curriculum vitae">
+  </iframe>
+
+  <p class="dialog-note">
+    If your browser does not display the PDF, use Open PDF or Download PDF.
+  </p>
+
+</dialog>
+
+<script defer src="site.js"></script>
+
+</body>
+</html>
