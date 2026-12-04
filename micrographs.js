@@ -47,7 +47,7 @@ window.MICROGRAPHS = [
   },
   {
     "technique": "sem",
-    "edited": "images/micrographs/sem/CrMnFeCoNi HEA as cast with C contamination.jpg",
+    "edited": "images/micrographs/sem/CrMnFeCoNi_HEA_as_cast.jpg",
     "original": "",
     "title": "CrMnFeCoNi HEA as cast with C contamination",
     "caption": "CrMnFeCoNi high entropy alloy (HEA) in as-casted conditions, showing graphite and multiconstituent carbide inclusions",
