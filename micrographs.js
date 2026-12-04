@@ -55,19 +55,43 @@ window.MICROGRAPHS = [
   },
   {
     "technique": "sem",
-    "edited": "images/micrographs/sem/sem-02-edited.jpg",
-    "original": "images/micrographs/sem/sem-02-original.jpg",
-    "title": "Title of micrograph 02",
-    "caption": "Replace with your material, technique, or image description.",
-    "alt": "SEM edited image placeholder 02"
+    "edited": "images/micrographs/sem/CrMnFeCoNi_HEA_Spray_Atomized_Powder.jpg",
+    "original": "",
+    "title": "CrMnFeCoNi HEA Spray Atomized Powder",
+    "caption": "Spray-atomized CrMnFeCoNi high entropy alloy (HEA) powder; showing spherical morphology and satellite particles",
+    "alt": "CrMnFeCoNi HEA Spray Atomized Powder"
+  },
+  {
+    "technique": "sem",
+    "edited": "images/micrographs/sem/LVD_Mn_Smokey_Quartz_(green)_edited.jpg",
+    "original": "images/micrographs/sem/LVD_Mn_Smokey_Quartz_(green)_original.jpg",
+    "title": "LVD Mn Smokey Quartz (green)",
+    "caption": "Natural Mn-doped microcrystalline quartz imaged under low vacuum conditions to utilize charging for artistic effect, artificially colored green/blue using Google Gemini",
+    "alt": "LVD Mn Smokey Quartz (green)"
+  },
+  {
+    "technique": "sem",
+    "edited": "images/micrographs/sem/LVD_Mn_Smokey_Quartz_(purple)_edited.jpg",
+    "original": "images/micrographs/sem/LVD_Mn_Smokey_Quartz_(purple)_original.jpg",
+    "title": "LVD Mn Smokey Quartz (purple)",
+    "caption": "Natural Mn-doped microcrystalline quartz imaged under low vacuum conditions to utilize charging for artistic effect, artificially colored pruple using Google Gemini",
+    "alt": "LVD Mn Smokey Quartz (purple)"
+  },
+  {
+    "technique": "sem",
+    "edited": "images/micrographs/sem/Nanocomposite_Coral_Reef_edited.jpg",
+    "original": "images/micrographs/sem/Nanocomposite_Coral_Reef_original.jpg",
+    "title": "Nanocomposite Coral Reef",
+    "caption": "Low-vacuum SEM imaging of crystallized W,Na-based contaminants within a nanocomposited oxide ceramic (NCOC) matrix, artificially colored using Google Gemini",
+    "alt": "Nanocomposite Coral Reef"
   },
   {
     "technique": "tem",
-    "edited": "images/micrographs/tem/tem-01-edited.jpg",
-    "original": "images/micrographs/tem/tem-01-original.jpg",
-    "title": "Title of micrograph 01",
-    "caption": "Replace with your material, technique, or image description.",
-    "alt": "TEM edited image placeholder 01"
+    "edited": "images/micrographs/tem/Nanothermite_Bunny.jpg",
+    "original": "",
+    "title": "Nanothermite Bunny",
+    "caption": "Nanoagglomerate of Al particle peppered with mixed metal oxides under bright field imaging in transmission mode",
+    "alt": "Nanothermite Bunny"
   },
   {
     "technique": "tem",
