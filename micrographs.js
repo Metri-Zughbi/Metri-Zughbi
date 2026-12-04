@@ -47,11 +47,11 @@ window.MICROGRAPHS = [
   },
   {
     "technique": "sem",
-    "edited": "images/micrographs/sem/sem-01-edited.jpg",
-    "original": "images/micrographs/sem/sem-01-original.jpg",
-    "title": "Title of micrograph 01",
-    "caption": "Replace with your material, technique, or image description.",
-    "alt": "SEM edited image placeholder 01"
+    "edited": "images/micrographs/sem/CrMnFeCoNi HEA as cast with C contamination.jpg",
+    "original": "",
+    "title": "CrMnFeCoNi HEA as cast with C contamination",
+    "caption": "CrMnFeCoNi high entropy alloy (HEA) in as-casted conditions, showing graphite and multiconstituent carbide inclusions",
+    "alt": "CrMnFeCoNi HEA as cast with C contamination"
   },
   {
     "technique": "sem",
